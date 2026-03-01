@@ -1,0 +1,10 @@
+# Ignore images
+*.png
+*.jpg
+*.jpeg
+
+# Ignore PDF files
+*.pdf
+
+# Ignore virtual environment folder
+.venv/
